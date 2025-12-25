@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>lajme360 | Modern News Portal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+
+  <style>
+    .fade-in {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    }
+    .fade-in.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .card:hover {
+      transform: scale(1.03);
+      transition: transform 0.3s ease;
+      z-index: 10;
+    }
+    .breaking-news {
+      animation: marquee 15s linear infinite;
+      white-space: nowrap;
+      display: inline-block;
+    }
+    @keyframes marquee {
+      0% { transform: translateX(100%); }
+      100% { transform: translateX(-100%); }
+
+      
+    }
+  </style>
+</head>
+<body class="bg-light text-dark">
+
+
+<nav class="navbar navbar-expand-lg navbar-light bg-white shadow fixed-top">
+  <div class="container">
+    <a class="navbar-brand fw-bold text-primary fs-4" href="#">
+      <i class="bi bi-globe2"></i> news<span class="text-danger">360</span>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link fw-bold" href="#top">Top Stories</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="#politics">Politics</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="#sports">Sports</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="#economy">Economy</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="#trending">Featured</a></li>
+        <li class="nav-item"><a class="nav-link fw-bold" href="#opinion">Opinion</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle fw-bold" href="#" role="button" data-bs-toggle="dropdown">More</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="#videos">Latest Videos</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="#subscribeModal" data-bs-toggle="modal">Subscribe</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex ms-lg-3" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search news">
+        <button class="btn btn-outline-primary" type="submit">Search</button>
+      </form>
+      <button class="btn btn-outline-secondary ms-2" id="toggleTheme">🌙</button>
+    </div>
+  </div>
+</nav>
+
+<div class="bg-danger text-white py-2 mt-5">
+  <div class="breaking-news fw-bold px-2">
+    🔴 Breaking: Global summit called amid rising tensions • Market update: Stocks surge worldwide • Sports: Championship finals tonight
+  </div>
+</div>
+
+
+<section class="bg-primary text-white py-5">
+  <div class="container">
+    <div class="row align-items-center">
+      <div class="col-lg-7">
+        <h1 class="fw-bold display-5">News That Matters — 360°</h1>
+        <p class="lead">Trusted journalism covering politics, world, business, technology, and sports.</p>
+        <button class="btn btn-light btn-lg" data-bs-toggle="modal" data-bs-target="#subscribeModal">
+          Subscribe for Free
+        </button>
+      </div>
+      <div class="col-lg-5 d-none d-lg-block">
+        <img src="https://source.unsplash.com/700x400/?newsroom,journalism" class="img-fluid rounded shadow fade-in">
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="top" class="container my-5">
+  <h2 class="fw-bold mb-4">Top Stories</h2>
+  <div class="row g-4">
+    <div class="col-lg-6 fade-in">
+      <div class="card shadow h-100">
+        <img src="https://source.unsplash.com/900x600/?world,politics" class="card-img-top">
+        <div class="card-body">
+          <span class="badge bg-danger">Lead Story</span>
+          <h4 class="mt-2">Global powers respond to major geopolitical shift</h4>
+          <p class="text-muted">Diplomatic talks intensify as markets and leaders react worldwide.</p>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-3 fade-in">
+      <div class="card shadow h-100">
+        <img src="https://source.unsplash.com/600x400/?economy,market" class="card-img-top">
+        <div class="card-body">
+          <span class="badge bg-success">Economy</span>
+          <h6 class="mt-2">Markets fluctuate amid uncertainty</h6>
+        </div>
+      </div>
+    </div>
+    <div class="col-lg-3 fade-in">
+      <div class="card shadow h-100">
+        <img src="https://source.unsplash.com/600x400/?technology,ai" class="card-img-top">
+        <div class="card-body">
+          <span class="badge bg-warning text-dark">Technology</span>
+          <h6 class="mt-2">AI innovation reshapes global industry</h6>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section id="politics" class="container my-5">
+  <h2 class="fw-bold mb-4">Politics</h2>
+  <div class="row g-4">
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="download.jfif" class="card-img-top"><div class="card-body"><span class="badge bg-primary">Politics</span><h6 class="mt-2">Parliament passes historic bill</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="download.jfif" class="card-img-top"><div class="card-body"><span class="badge bg-primary">Politics</span><h6 class="mt-2">Election debates heat up</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="download.jfif" class="card-img-top"><div class="card-body"><span class="badge bg-primary">Politics</span><h6 class="mt-2">Mass protests erupt in city center</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="download.jfif" class="card-img-top"><div class="card-body"><span class="badge bg-primary">Politics</span><h6 class="mt-2">Diplomatic talks yield breakthrough</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="download.jfif" class="card-img-top"><div class="card-body"><span class="badge bg-primary">Politics</span><h6 class="mt-2">Government announces new reforms</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="download.jfif" class="card-img-top"><div class="card-body"><span class="badge bg-primary">Politics</span><h6 class="mt-2">Campaign season intensifies nationwide</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="download.jfif" class="card-img-top"><div class="card-body"><span class="badge bg-primary">Politics</span><h6 class="mt-2">Minister announces new policy</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="download.jfif" class="card-img-top"><div class="card-body"><span class="badge bg-primary">Politics</span><h6 class="mt-2">Senate debates new legislation</h6></div></div></div>
+  </div>
+</section>
+
+
+<section id="sports" class="container my-5">
+  <h2 class="fw-bold mb-4">Sports</h2>
+  <div class="row g-4">
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?football,stadium" class="card-img-top"><div class="card-body"><span class="badge bg-danger">Sports</span><h6 class="mt-2">Championship final ends dramatically</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?basketball" class="card-img-top"><div class="card-body"><span class="badge bg-danger">Sports</span><h6 class="mt-2">Star player breaks scoring record</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?tennis" class="card-img-top"><div class="card-body"><span class="badge bg-danger">Sports</span><h6 class="mt-2">Grand Slam delivers surprise result</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?formula1" class="card-img-top"><div class="card-body"><span class="badge bg-danger">Sports</span><h6 class="mt-2">Race weekend shocks fans</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?olympics" class="card-img-top"><div class="card-body"><span class="badge bg-danger">Sports</span><h6 class="mt-2">Olympic hopefuls compete in qualifiers</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?soccer" class="card-img-top"><div class="card-body"><span class="badge bg-danger">Sports</span><h6 class="mt-2">Local leagues draw big crowds</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?cricket" class="card-img-top"><div class="card-body"><span class="badge bg-danger">Sports</span><h6 class="mt-2">Cricket finals excitement builds</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?swimming" class="card-img-top"><div class="card-body"><span class="badge bg-danger">Sports</span><h6 class="mt-2">Swimming championship concludes</h6></div></div></div>
+  </div>
+</section>
+
+
+<section id="economy" class="container my-5">
+  <h2 class="fw-bold mb-4">Economy</h2>
+  <div class="row g-4">
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?stock,market" class="card-img-top"><div class="card-body"><span class="badge bg-success">Economy</span><h6 class="mt-2">Stocks rebound after sharp decline</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?startup" class="card-img-top"><div class="card-body"><span class="badge bg-success">Economy</span><h6 class="mt-2">Startup raises record funding round</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?banking" class="card-img-top"><div class="card-body"><span class="badge bg-success">Economy</span><h6 class="mt-2">Banks adjust interest rate outlook</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?finance" class="card-img-top"><div class="card-body"><span class="badge bg-success">Economy</span><h6 class="mt-2">Global markets respond to inflation</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?investment" class="card-img-top"><div class="card-body"><span class="badge bg-success">Economy</span><h6 class="mt-2">Investors eye tech stocks</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?trade" class="card-img-top"><div class="card-body"><span class="badge bg-success">Economy</span><h6 class="mt-2">Trade agreements signed</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?cryptocurrency" class="card-img-top"><div class="card-body"><span class="badge bg-success">Economy</span><h6 class="mt-2">Cryptocurrency market surges</h6></div></div></div>
+    <div class="col-md-3 fade-in"><div class="card shadow h-100"><img src="https://source.unsplash.com/400x300/?realestate" class="card-img-top"><div class="card-body"><span class="badge bg-success">Economy</span><h6 class="mt-2">Real estate trends in major cities</h6></div></div></div>
+  </div>
+</section>
+
+
+<section id="trending" class="container my-5">
+  <h2 class="fw-bold mb-4">Featured Today</h2>
+  <div id="featuredCarousel" class="carousel slide fade-in" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <div class="carousel-item active">
+        <img src="download.jfif" class="d-block w-100 rounded">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+          <h5>Breaking: New tech breakthrough unveiled</h5>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="download.jfif" class="d-block w-100 rounded">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+          <h5>World leaders meet for historic talks</h5>
+        </div>
+      </div>
+      <div class="carousel-item">
+        <img src="download.jfif" class="d-block w-100 rounded">
+        <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-2">
+          <h5>Sports season kicks off with record attendance</h5>
+        </div>
+      </div>
+    </div>
+    <button class="carousel-control-prev" type="button" data-bs-target="#featuredCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#featuredCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+</section>
+
+
+<section id="videos" class="container my-5">
+  <h2 class="fw-bold mb-4">Latest Videos</h2>
+  <div class="row g-4">
+    <div class="col-md-4 fade-in">
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.youtube.com/embed/ScMzIvxBSi4" title="YouTube video" allowfullscreen></iframe>
+      </div>
+      <h6 class="mt-2">Global News Update</h6>
+    </div>
+    <div class="col-md-4 fade-in">
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.youtube.com/embed/tgbNymZ7vqY" title="YouTube video" allowfullscreen></iframe>
+      </div>
+      <h6 class="mt-2">Economic Highlights</h6>
+    </div>
+    <div class="col-md-4 fade-in">
+      <div class="ratio ratio-16x9">
+        <iframe src="https://www.youtube.com/embed/oHg5SJYRHA0" title="YouTube video" allowfullscreen></iframe>
+      </div>
+      <h6 class="mt-2">Sports Recap</h6>
+    </div>
+  </div>
+</section>
+
+
+<section id="opinion" class="container my-5">
+  <h2 class="fw-bold mb-4">Opinion</h2>
+  <div class="row g-4">
+    <div class="col-md-4 fade-in"><div class="card shadow h-100 p-3"><h6 class="fw-bold">Editorial: The Future of Democracy</h6><p class="text-muted">Analyzing political trends and citizen engagement globally.</p></div></div>
+    <div class="col-md-4 fade-in"><div class="card shadow h-100 p-3"><h6 class="fw-bold">Column: Tech Ethics</h6><p class="text-muted">Exploring AI and technology's societal impact.</p></div></div>
+    <div class="col-md-4 fade-in"><div class="card shadow h-100 p-3"><h6 class="fw-bold">Opinion: Sports and Society</h6><p class="text-muted">How sports influence culture and youth.</p></div></div>
+  </div>
+</section>
+
+
+<footer class="bg-secondary text-dark py-5 mt-5">
+  <div class="container">
+    <div class="row">
+      <div class="col-md-3 mb-3">
+        <h6 class="fw-bold">About news360</h6>
+        <p>360° coverage on politics, economy, sports, tech, and world news.</p>
+      </div>
+      <div class="col-md-3 mb-3">
+        <h6 class="fw-bold">Sections</h6>
+        <ul class="list-unstyled">
+          <li><a href="#top" class="footer-link">Top Stories</a></li>
+          <li><a href="#politics" class="footer-link">Politics</a></li>
+          <li><a href="#sports" class="footer-link">Sports</a></li>
+          <li><a href="#economy" class="footer-link">Economy</a></li>
+        </ul>
+      </div>
+      <div class="col-md-3 mb-3">
+        <h6 class="fw-bold">Follow Us</h6>
+        <a href="#" class="footer-link me-2"><i class="bi bi-facebook"></i></a>
+        <a href="#" class="footer-link me-2"><i class="bi bi-twitter"></i></a>
+        <a href="#" class="footer-link me-2"><i class="bi bi-instagram"></i></a>
+      </div>
+      <div class="col-md-3 mb-3">
+        <h6 class="fw-bold">Subscribe</h6>
+        <button class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#subscribeModal">Subscribe Now</button>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<div class="modal fade" id="subscribeModal" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Subscribe to lajme360</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">
+        <input type="email" class="form-control" placeholder="Enter your email">
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-primary">Subscribe</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+<script>
+
+  const faders = document.querySelectorAll('.fade-in');
+  const appearOptions = { threshold: 0.1 };
+  const appearOnScroll = new IntersectionObserver((entries, observer) => {
+    entries.forEach(entry => { 
+      if(entry.isIntersecting){ 
+        entry.target.classList.add('show'); 
+        observer.unobserve(entry.target); 
+      } 
+    });
+  }, appearOptions);
+  faders.forEach(fader => appearOnScroll.observe(fader));
+
+  const toggleThemeBtn = document.getElementById('toggleTheme');
+  toggleThemeBtn.addEventListener('click', () => {
+    const body = document.body;
+    const navbar = document.querySelector('.navbar');
+    const footer = document.querySelector('footer');
+    const cards = document.querySelectorAll('.card');
+    const badges = document.querySelectorAll('.badge');
+    const carouselCaptions = document.querySelectorAll('.carousel-caption');
+
+
+    body.classList.toggle('bg-dark');
+    body.classList.toggle('text-white');
+    body.classList.toggle('bg-light');
+    body.classList.toggle('text-dark');
+
+    
+    navbar.classList.toggle('navbar-dark');
+    navbar.classList.toggle('bg-dark');
+    navbar.classList.toggle('navbar-light');
+    navbar.classList.toggle('bg-white');
+
+   
+    footer.classList.toggle('bg-dark');
+    footer.classList.toggle('text-white');
+    footer.classList.toggle('bg-white');
+    footer.classList.toggle('text-dark');
+
+
+    cards.forEach(card => {
+      card.classList.toggle('bg-dark');
+      card.classList.toggle('text-white');
+      card.classList.toggle('bg-light');
+      card.classList.toggle('text-dark');
+      card.classList.toggle('border-light');
+    });
+
+
+    badges.forEach(badge => {
+      badge.classList.toggle('text-dark');
+      badge.classList.toggle('text-white');
+      badge.classList.toggle('bg-dark');
+    });
+
+
+    carouselCaptions.forEach(caption => {
+      caption.classList.toggle('bg-dark');
+      caption.classList.toggle('bg-opacity-50');
+      caption.classList.toggle('bg-opacity-25');
+    });
+
+
+    if(body.classList.contains('bg-dark')){
+      toggleThemeBtn.textContent = '☀️';
+    } else {
+      toggleThemeBtn.textContent = '🌙';
+    }
+  });
+
+
+  const subscribeBtn = document.querySelector('#subscribeModal button.btn-primary');
+  subscribeBtn.addEventListener('click', () => {
+    const emailInput = document.querySelector('#subscribeModal input[type="email"]');
+    if(emailInput.value.trim() === ''){
+      alert('Please enter a valid email.');
+    } else {
+      alert(`Thank you for subscribing with: ${emailInput.value}`);
+      emailInput.value = '';
+      // Close modal
+      const modal = bootstrap.Modal.getInstance(document.getElementById('subscribeModal'));
+      modal.hide();
+    }
+  });
+</script>
+</body>
+</html>
